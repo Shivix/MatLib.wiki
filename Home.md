@@ -2,7 +2,7 @@
 
 - [Setup](https://github.com/Shivix/MatLib/wiki/Setup)
 
-- [Initialising your matrices](https://github.com/Shivix/MatLib/wiki/Init)
+- [Initialising your matrices](https://github.com/Shivix/MatLib/wiki/Initalising-your-matrices)
 
 - [Element Access](https://github.com/Shivix/MatLib/wiki/Element-Access)
 
