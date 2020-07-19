@@ -4,6 +4,8 @@
 
 - [Initialising your matrices](https://github.com/Shivix/MatLib/wiki/Init)
 
+- [Element Access](https://github.com/Shivix/MatLib/wiki/Element-Access)
+
 - [Arithmetic Operations](https://github.com/Shivix/MatLib/wiki/Arithmetic-Operations)
 
 - [Main Operations](https://github.com/Shivix/MatLib/wiki/Main-Operations)
