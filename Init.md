@@ -14,6 +14,6 @@ MatLib::matrix<float, 4, 5> example = {{{{0 , 1 , 2 , 3 , 4 },
 }}};
 ```
 
-Note: Each pair of '{}' accesses further into the data
+*Note: Each pair of '{}' accesses further into the data*
 
-Note2: An Alias can be used if MatLib:: is deemed to verbose e.g. ```namespace ml = MatLib;```
+*Note2: An Alias can be used if MatLib:: is deemed to verbose e.g.* ```namespace ml = MatLib;```
