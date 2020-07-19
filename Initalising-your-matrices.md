@@ -1,5 +1,3 @@
-# Initalising your matrices
-
 Matrix takes 3 template parameters: the Type of data stored, the number of rows, and the number of columns. So for a 4x5 matrix containing doubles you would type:
 ```cpp
 MatLib::matrix<double, 4, 5> exampleMatrix;
