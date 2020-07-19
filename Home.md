@@ -1,12 +1,10 @@
-Welcome to the MatLib wiki!
-
-## Getting Started
+# Welcome to the MatLib wiki!
 
 - [Setup](https://github.com/Shivix/MatLib/wiki/Setup)
+
 - [Initialising your matrices](https://github.com/Shivix/MatLib/wiki/Init)
 
-## Accessing Elements
+- [Arithmetic Operations](https://github.com/Shivix/MatLib/wiki/Arithmetic-Operations)
 
-## Arithmetics
+- [Main Operations](https://github.com/Shivix/MatLib/wiki/Main-Operations)
 
-## Mathematical Manipulations
