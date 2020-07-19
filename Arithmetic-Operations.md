@@ -3,7 +3,7 @@
 Matrix has all basic arithmetic operators overloaded to perform matrix arithmetic.
 
 ```cpp
-MatLib::matrix<float, 3, 3> exampleMatrix1 = {{{{0, 1, 2},
+MatLib::matrix<float, 3, 3> exampleMatrix = {{{{0, 1, 2},
                                                 {3, 4, 5},
                                                 {6, 7, 8}
 }}};
