@@ -1,5 +1,3 @@
-# Main Operations
-
 ## Determinant
 
 getDeterminant() will return the determinant of any matrix that calls it.
