@@ -1,5 +1,3 @@
-# Arithmetic Operations
-
 Matrix has all basic arithmetic operators overloaded to perform matrix arithmetic.
 
 ```cpp
