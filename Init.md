@@ -8,9 +8,9 @@ MatLib::matrix<double, 4, 5> exampleMatrix;
 Since Matrix is an aggregate, it can therefore use aggregate initialisation. Example:
 ```cpp
 MatLib::matrix<float, 4, 5> exampleMatrix = {{{{0 , 1 , 2 , 3 , 4 },
-                                         {5 , 6 , 7 , 8 , 9 },
-                                         {10, 11, 12, 13, 14},
-                                         {15, 16, 17, 18, 19}
+                                               {5 , 6 , 7 , 8 , 9 },
+                                               {10, 11, 12, 13, 14},
+                                               {15, 16, 17, 18, 19}
 }}};
 ```
 
