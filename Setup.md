@@ -1,5 +1,3 @@
-# Setup
-
 MatLib is designed with usability in mind and is a header-only library.
 
 First clone the repository with "git clone https://github.com/Shivix/MatLib"
