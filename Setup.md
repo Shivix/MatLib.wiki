@@ -8,3 +8,4 @@ Now you simply need to add the "MatLib" folder to your project directory and typ
 ```cpp
 #include "MatLib/matrix.hpp"
 ```
+**NOTE: C++17 or above is required for this library**
